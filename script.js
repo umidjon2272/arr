@@ -47,7 +47,7 @@ let urtabal = students
         let total = student.scores
             .reduce((sum, score) => sum + score, 0);
         let average = total / 3;
-        return { name: student.name, average: parseFloat(average.toFixed(1)) };
+        return { name: student.name, average: (average.toFixed(1)) };
     });
 
 console.log(urtabal);
